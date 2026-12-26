@@ -385,7 +385,7 @@ a.hb-row:hover{background:rgba(15,42,74,.06);color:var(--redink)}
 .lk-fab{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:60;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border:0;border-radius:999px;background:var(--navy);color:#fff;font:800 15px Montserrat,sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(7,22,43,.35)}
 .lk-fab:hover{background:var(--redink)}
 .lk-fab:focus-visible,.lk-x:focus-visible,.lk-skip:focus-visible{outline:3px solid #4C8DDB;outline-offset:2px}
-.lk-dlg{width:min(540px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:18px;background:var(--bg,#F4F6FA);color:var(--ink);overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.lk-dlg{position:fixed;inset:0;margin:auto;height:fit-content;width:min(540px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:18px;background:var(--bg,#F4F6FA);color:var(--ink);overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.45)}
 .lk-dlg::backdrop{background:rgba(7,22,43,.74);backdrop-filter:blur(3px)}
 .lk-head{display:flex;align-items:center;gap:12px;padding:16px 16px 6px;position:sticky;top:0;background:var(--bg,#F4F6FA);z-index:1}
 .lk-head img{border-radius:50%;width:52px;height:52px;box-shadow:0 2px 8px rgba(15,42,74,.3)}
